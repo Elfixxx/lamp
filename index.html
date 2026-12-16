@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LAMP — Lampes d'auteur</title>
+  <meta name="description" content="LAMP : douze lampes choisies une par une auprès de deux ateliers, et un outil pour trouver la vôtre en cinq questions.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111110'/%3E%3Ccircle cx='16' cy='14' r='6' fill='%23F2B33D'/%3E%3C/svg%3E">
+</head>
+<body class="is-off">
+  <a class="skip" href="#main">Aller au contenu</a>
+
+  <header class="top">
+    <a class="logo" href="#/" aria-label="LAMP, accueil">LAMP<span class="logo-dot" aria-hidden="true"></span></a>
+    <div class="top-meta mono" aria-hidden="true">12 lampes — 2 ateliers</div>
+    <nav class="top-nav mono" aria-label="Raccourcis">
+      <button class="switch" type="button" aria-pressed="false" data-switch>
+        <span class="switch-track"><span class="switch-knob"></span></span>
+        <span class="switch-label">Lumière off</span>
+      </button>
+      <a href="#/panier" class="cart-link">Panier (<span data-cart-count>0</span>)</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" data-menu-open>Menu <span class="burger" aria-hidden="true"></span></button>
+    </nav>
+  </header>
+
+  <div class="menu" id="menu" hidden>
+    <div class="menu-inner">
+      <div class="menu-head mono"><span>(—) Index</span><span class="muted">Quatre pièces, une lumière</span></div>
+      <ol class="menu-list">
+        <li><a href="#/"><span class="mono muted">01</span>Accueil</a></li>
+        <li><a href="#/trouver"><span class="mono muted">02</span>Trouver</a></li>
+        <li><a href="#/catalogue"><span class="mono muted">03</span>Catalogue</a></li>
+        <li><a href="#/ateliers"><span class="mono muted">04</span>Ateliers</a></li>
+      </ol>
+      <div class="menu-foot mono">
+        <div><span class="muted">Contact</span><a href="mailto:bonjour@lamp.example">bonjour@lamp.example</a></div>
+        <div><span class="muted">Livraison</span><span>3 à 7 jours ouvrés</span></div>
+        <button type="button" class="menu-close" data-menu-close>Fermer ✕</button>
+      </div>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1"></main>
+
+  <footer class="foot">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <span class="mono muted">(—) LAMP</span>
+        <p>Une sélection de lampes d'auteur, fabriquées en petites séries par deux ateliers. Choisies pour la lumière qu'elles donnent, pas seulement pour leur forme.</p>
+      </div>
+      <div class="mono"><span class="muted">Contact</span><a href="mailto:bonjour@lamp.example">bonjour@lamp.example</a><span>Lun — ven, 9 h — 18 h</span></div>
+      <div class="mono"><span class="muted">Boutique</span><a href="#/trouver">Trouver</a><a href="#/catalogue">Catalogue</a><a href="#/panier">Panier</a></div>
+      <div class="mono"><span class="muted">Maison</span><a href="#/ateliers">Ateliers</a><span>Livraison offerte dès 100 €</span><span>Retours sous 30 jours</span></div>
+    </div>
+    <div class="foot-word" aria-hidden="true">LAMP</div>
+    <div class="foot-bar mono muted"><span>© 2026 LAMP</span><span>Index v.01 — fait main</span></div>
+  </footer>
+
+  <div class="toast mono" role="status" aria-live="polite" data-toast></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
